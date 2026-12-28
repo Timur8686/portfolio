@@ -1,0 +1,2 @@
+# portfolio
+Mening birinchi saytim.
